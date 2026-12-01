@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-12-01T02:56:13.199Z",
+  "algorithm": "SHA-256",
+  "count": 13,
+  "images": [
+    {
+      "filename": "Atil Circle Café Facade.png",
+      "width": 1448,
+      "height": 1086,
+      "aspectRatio": 1.3333,
+      "ratio": "4:3",
+      "bytes": 2667781,
+      "sha256": "65AB3D176F8DE940224DBF5583EF5000D57B74814F214613750D35C9623B6601"
+    },
+    {
+      "filename": "Crispy Vegetable Spring Rolls with Chili Dip.png",
+      "width": 1485,
+      "height": 1059,
+      "aspectRatio": 1.4023,
+      "ratio": "495:353",
+      "bytes": 2720489,
+      "sha256": "6707AB61E12E6AB1452EC1E5E1FBA0130DCAEE0DACBA3CBA5CB208C90E5A8F0E"
+    },
+    {
+      "filename": "Earthy Minimalist Cafe Menu Poster.png",
+      "width": 1086,
+      "height": 1448,
+      "aspectRatio": 0.75,
+      "ratio": "3:4",
+      "bytes": 2066669,
+      "sha256": "2DA85A4518F277253D366E16AB3F70DDC5BFEA9708AE0E9FCCADBFE2FA19A39D"
+    },
+    {
+      "filename": "Glossy Dumplings in Bamboo Steamer.png",
+      "width": 1485,
+      "height": 1059,
+      "aspectRatio": 1.4023,
+      "ratio": "495:353",
+      "bytes": 3076344,
+      "sha256": "ECABF10DABE8F5020E0E9BB0C4178A318F21617F85F90D49EE749F12B45A2F7D"
+    },
+    {
+      "filename": "Golden Pancake Stack with Caramelized Bananas.png",
+      "width": 1087,
+      "height": 1446,
+      "aspectRatio": 0.7517,
+      "ratio": "1087:1446",
+      "bytes": 2244915,
+      "sha256": "F7D3743FF6867DD3D66CDC5A521C28779C14A269FD2B34EF52C3F7E02CA60899"
+    },
+    {
+      "filename": "Gourmet Roasted Vegetable Pizza.png",
+      "width": 1085,
+      "height": 1450,
+      "aspectRatio": 0.7483,
+      "ratio": "217:290",
+      "bytes": 3226803,
+      "sha256": "A6D9A39FD7CF18E8E2793F54D6095117BAB7C70C694D310CDB2B08F812030010"
+    },
+    {
+      "filename": "Modern Café Interior with Golden Niches.png",
+      "width": 1448,
+      "height": 1086,
+      "aspectRatio": 1.3333,
+      "ratio": "4:3",
+      "bytes": 2390198,
+      "sha256": "898B4D2D5C0C82963C317085335988AA807E66D48BF1CC62010D43EE12DD258B"
+    },
+    {
+      "filename": "Modern Café with Tiled Display.png",
+      "width": 1448,
+      "height": 1086,
+      "aspectRatio": 1.3333,
+      "ratio": "4:3",
+      "bytes": 2594787,
+      "sha256": "7F6D617953717AC1CB0CC533781C5D715ABDF4FDD41B6E030682CA918CBA72C7"
+    },
+    {
+      "filename": "Rustic Café Latte with Rosette Art.png",
+      "width": 1448,
+      "height": 1086,
+      "aspectRatio": 1.3333,
+      "ratio": "4:3",
+      "bytes": 2625317,
+      "sha256": "8ABABEBCC3B9B966688C97D2A7562509DBA539CCFDCBFF170AF139E9769273EA"
+    },
+    {
+      "filename": "Spacious Modern Café Interior.png",
+      "width": 1448,
+      "height": 1086,
+      "aspectRatio": 1.3333,
+      "ratio": "4:3",
+      "bytes": 2436128,
+      "sha256": "AB1807BFF015BE2DC15F7436FF890785FDD973167D8F0F2CCF78F6F090888C90"
+    },
+    {
+      "filename": "Speckled Latte in a Cozy Café.png",
+      "width": 1448,
+      "height": 1086,
+      "aspectRatio": 1.3333,
+      "ratio": "4:3",
+      "bytes": 2462149,
+      "sha256": "19C995DC70BEF2A10C8CB820D2B97691188D7AD0798A217513EE58DA51C2390B"
+    },
+    {
+      "filename": "Sunlit Modern Café Interior.png",
+      "width": 1448,
+      "height": 1086,
+      "aspectRatio": 1.3333,
+      "ratio": "4:3",
+      "bytes": 2452869,
+      "sha256": "DD939C651B4BA0372F105655140510CF239AF19022BFAD52C7AB552F1EA2EFEE"
+    },
+    {
+      "filename": "Warm Chocolate Chip Cookie Stack.png",
+      "width": 1448,
+      "height": 1086,
+      "aspectRatio": 1.3333,
+      "ratio": "4:3",
+      "bytes": 2509975,
+      "sha256": "124493CAEF8ADDB0786096AE8A9CC28B12915B4F0A019DD4C2678E4FD49F8BB9"
+    }
+  ]
+}

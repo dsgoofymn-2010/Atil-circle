@@ -1,0 +1,22 @@
+# Normalize line endings for text, but never touch binary assets.
+* text=auto eol=lf
+
+# Photographs are byte-for-byte originals; no filters, no conversion.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.avif binary
+*.ico binary
+
+# Fonts
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.eot binary
+
+# Text assets
+*.json text
+*.svg text

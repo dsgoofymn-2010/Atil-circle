@@ -1,0 +1,31 @@
+{
+  "name": "atil-circle",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ATIL CIRCLE, a café and dining destination. Editorial site with untouched original photography.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "postbuild": "npm run verify:images",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "verify:images": "node scripts/verify-images.mjs",
+    "verify:served": "node scripts/verify-served.mjs",
+    "manifest": "node scripts/generate-manifest.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

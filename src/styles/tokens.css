@@ -1,0 +1,47 @@
+﻿:root {
+  --ivory: #f5f0e7;
+  --cream: #e9dfce;
+  --espresso: #38251d;
+  --charcoal: #211c18;
+  --olive: #77764b;
+  --gold: #b99a62;
+  --white: #ffffff;
+
+  --ink: #2c211b;
+  --muted: #5a4a3e;
+  --hairline: rgba(56, 37, 29, 0.18);
+  --hairline-soft: rgba(56, 37, 29, 0.1);
+  --hairline-light: rgba(245, 240, 231, 0.22);
+  --hairline-light-soft: rgba(245, 240, 231, 0.12);
+  --gold-soft: rgba(185, 154, 98, 0.52);
+
+  --shell: 1520px;
+  --gutter: clamp(1.25rem, 4.2vw, 4.5rem);
+  --section-y: clamp(7.5rem, 10vw, 12.5rem);
+  --header-h: 78px;
+
+  --font-display: "Cormorant Garamond", "Iowan Old Style", "Times New Roman",
+    serif;
+  --font-sans: "Manrope", "Helvetica Neue", Arial, sans-serif;
+
+  --fs-body: clamp(1rem, 0.25vw + 0.94rem, 1.0625rem);
+  --fs-small: 0.8125rem;
+  --fs-label: 0.8125rem;
+  --fs-display: clamp(3rem, 5.2vw, 5.25rem);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+@media (max-width: 900px) {
+  :root {
+    --header-h: 66px;
+    --section-y: clamp(4.5rem, 12vw, 6rem);
+  }
+}
+
+@media (max-width: 520px) {
+  :root {
+    --fs-body: 1rem;
+  }
+}
